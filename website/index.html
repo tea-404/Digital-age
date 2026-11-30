@@ -1,60 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="favicons/favicon.ico" sizes="32x32">
-    <link rel="icon" href="favicons/favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="favicons/apple-touch-icon.png">
-    <link rel="manifest" href="favicons/site.webmanifest">
-    <link rel="stylesheet" href="style/style.css">
-    <title>Empty</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Digital Age - an IT1 project about Google, TikTok and YouTube. Work in progress.">
+  <title>Digital Samtid · Home</title>
+  <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg">
+  <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
-    <nav class="navbar">
-        <a></a>
-        <a></a>
-        <a></a>
-        <a></a>
-    </nav>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <!-- Thin bar at the very top that fills up as you scroll -->
+  <div class="progress" aria-hidden="true"></div>
 
-    <header>
-        <p></p>
-        <h1></h1>
-        <p></p>
-        <a href=""></a>
-    </header>
+  <!-- Header + footer get copied to every page, keep them identical -->
+  <header class="site-header" id="top">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="favicons/favicon.svg" alt="" width="34" height="34">
+        <span>Digital Age</span>
+      </a>
+      <nav aria-label="Main menu">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="P1.html">Google</a></li>
+          <li><a href="P2.html">TikTok</a></li>
+          <li><a href="P3.html">YouTube</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-        <section>
-            <h2></h2>
-            <p></p>
-            <p></p>
-        </section>
+  <main id="main">
 
-        <section class="section">
-            <div class="image-cards">
+    <!-- Hero. the background photo lives at assets/hero.jpg -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">IT1 project · Technology, individuals &amp; society</p>
+          <h1>Digital <span class="accent">Age</span></h1>
+          <p class="lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          <ul class="meta">
+            <li>3 projects</li>
+            <li>Work in progress</li>
+          </ul>
+          <a class="scroll-hint" href="#projects">Scroll to spin the logo <span aria-hidden="true">↓</span></a>
+        </div>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        <!-- Cool orbit animation: our logo in the middle, the three brand logos on the ring. scrolling turns the whole thing, the chips counter-rotate so the logos never end up upside down -->
+        <div class="orbit">
+          <div class="ring ring-outer" aria-hidden="true"></div>
+          <div class="ring ring-inner" aria-hidden="true"></div>
+          <img class="hero-logo" src="favicons/favicon.svg" alt="The Digital Age logo. It spins as you scroll down the page.">
+          <div class="orbit-track">
+            <div class="sat sat-1">
+              <div class="chip-pos"><div class="chip-counter"><div class="chip">
+                <img src="assets/google.svg" alt="Google logo">
+              </div></div></div>
             </div>
-        </section>
-    </main>
+            <div class="sat sat-2">
+              <div class="chip-pos"><div class="chip-counter"><div class="chip">
+                <img src="assets/tiktok.svg" alt="TikTok logo">
+              </div></div></div>
+            </div>
+            <div class="sat sat-3">
+              <div class="chip-pos"><div class="chip-counter"><div class="chip">
+                <img src="assets/youtube.svg" alt="YouTube logo">
+              </div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="hero-note">The image is about an algorithm.</p>
+    </section>
+
+    <!-- scrolling words strip, pauses when you hover it -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <ul>
+          <li>algorithms</li><li>✦</li><li>attention</li><li>✦</li><li>data</li><li>✦</li>
+          <li>policies</li><li>✦</li><li>feeds</li><li>✦</li><li>screen time</li><li>✦</li>
+        </ul>
+        <!-- second copy so the loop has no gap -->
+        <ul>
+          <li>algorithms</li><li>✦</li><li>attention</li><li>✦</li><li>data</li><li>✦</li>
+          <li>policies</li><li>✦</li><li>feeds</li><li>✦</li><li>screen time</li><li>✦</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Project cards. Hover one: it lifts, a colour bar grows on top,
+         a light stripe sweeps across and the logo does a full flip -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2>Our projects</h2>
+        <p class="section-intro">One platform each, one question each. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <div class="card-grid">
+          <article class="card reveal">
+            <div class="coin coin-google">
+              <img src="assets/google.svg" alt="Google logo">
+            </div>
+            <h3>Google</h3>
+            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+            <a class="read" href="P1.html">Read the project <span class="arrow" aria-hidden="true">→</span></a>
+          </article>
+          <article class="card reveal">
+            <div class="coin coin-tiktok">
+              <img src="assets/tiktok.svg" alt="TikTok logo">
+            </div>
+            <h3>TikTok</h3>
+            <p class="card-text">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>
+            <a class="read" href="P2.html">Read the project <span class="arrow" aria-hidden="true">→</span></a>
+          </article>
+          <article class="card reveal">
+            <div class="coin coin-youtube">
+              <img src="assets/youtube.svg" alt="YouTube logo">
+            </div>
+            <h3>YouTube</h3>
+            <p class="card-text">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p>
+            <a class="read" href="P3.html">Read the project <span class="arrow" aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- about section, text coming soon -->
+    <section class="section section-tint" id="about">
+      <div class="container prose reveal">
+        <h2>What this project is about</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet.</p>
+        <p>Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.</p>
+        <div class="info-box">
+          <p><strong>Fact goes here:</strong> lorem ipsum dolor sit amet, consectetur adipiscing elit. (source link goes here too)</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="brand">
+          <img class="brand-logo" src="favicons/favicon.svg" alt="" width="34" height="34">
+          <span>Digital Age</span>
+        </p>
+        <p>An IT1 project about technology, individuals and society. Still under construction.</p>
+      </div>
+      <nav aria-label="Footer menu">
+        <h2 class="footer-h">Pages</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="P1.html">Google</a></li>
+          <li><a href="P2.html">TikTok</a></li>
+          <li><a href="P3.html">YouTube</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Digital Age · plain HTML &amp; CSS</p>
+      <p class="palette" aria-label="Our colour palette">
+        <span class="dot dot-ink" title="#1C2321"></span>
+        <span class="dot dot-blue" title="#AFC1D6"></span>
+        <span class="dot dot-gray" title="#5E6572"></span>
+      </p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
 </body>
 </html>
