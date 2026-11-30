@@ -9,9 +9,6 @@
   <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <!-- Thin bar at the very top that fills up as you scroll -->
-  <div class="progress" aria-hidden="true"></div>
 
   <!-- Header + footer get copied to every page, keep them identical -->
   <header class="site-header" id="top">
@@ -33,61 +30,6 @@
 
   <main id="main">
 
-    <!-- Hero. the background photo lives at assets/hero.jpg -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="kicker">IT1 project · Technology, individuals &amp; society</p>
-          <h1>Digital <span class="accent">Age</span></h1>
-          <p class="lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-          <ul class="meta">
-            <li>3 projects</li>
-            <li>Work in progress</li>
-          </ul>
-          <a class="scroll-hint" href="#projects">Scroll to spin the logo <span aria-hidden="true">↓</span></a>
-        </div>
-
-        <!-- Cool orbit animation: our logo in the middle, the three brand logos on the ring. scrolling turns the whole thing, the chips counter-rotate so the logos never end up upside down -->
-        <div class="orbit">
-          <div class="ring ring-outer" aria-hidden="true"></div>
-          <div class="ring ring-inner" aria-hidden="true"></div>
-          <img class="hero-logo" src="favicons/favicon.svg" alt="The Digital Age logo. It spins as you scroll down the page.">
-          <div class="orbit-track">
-            <div class="sat sat-1">
-              <div class="chip-pos"><div class="chip-counter"><div class="chip">
-                <img src="assets/google.svg" alt="Google logo">
-              </div></div></div>
-            </div>
-            <div class="sat sat-2">
-              <div class="chip-pos"><div class="chip-counter"><div class="chip">
-                <img src="assets/tiktok.svg" alt="TikTok logo">
-              </div></div></div>
-            </div>
-            <div class="sat sat-3">
-              <div class="chip-pos"><div class="chip-counter"><div class="chip">
-                <img src="assets/youtube.svg" alt="YouTube logo">
-              </div></div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <p class="hero-note">The image is about an algorithm.</p>
-    </section>
-
-    <!-- scrolling words strip, pauses when you hover it -->
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <ul>
-          <li>algorithms</li><li>✦</li><li>attention</li><li>✦</li><li>data</li><li>✦</li>
-          <li>policies</li><li>✦</li><li>feeds</li><li>✦</li><li>screen time</li><li>✦</li>
-        </ul>
-        <!-- second copy so the loop has no gap -->
-        <ul>
-          <li>algorithms</li><li>✦</li><li>attention</li><li>✦</li><li>data</li><li>✦</li>
-          <li>policies</li><li>✦</li><li>feeds</li><li>✦</li><li>screen time</li><li>✦</li>
-        </ul>
-      </div>
-    </div>
 
     <!-- Project cards. Hover one: it lifts, a colour bar grows on top,
          a light stripe sweeps across and the logo does a full flip -->
@@ -157,7 +99,6 @@
       </nav>
     </div>
     <div class="container footer-bottom">
-      <p>© 2026 Digital Age · plain HTML &amp; CSS</p>
       <p class="palette" aria-label="Our colour palette">
         <span class="dot dot-ink" title="#1C2321"></span>
         <span class="dot dot-blue" title="#AFC1D6"></span>
