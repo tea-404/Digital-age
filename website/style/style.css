@@ -98,6 +98,7 @@ a { color: var(--link); }
   position: sticky; top: 0;
   background: var(--paper);
   border-bottom: 1px solid var(--border);
+  z-index: 1000;
 }
 
 .nav-bar {
@@ -108,7 +109,9 @@ a { color: var(--link); }
 }
 
 .brand {
-  display: flex; align-items: center; gap: .6rem;
+  display: flex; 
+  align-items: center; 
+  gap: .6rem;
   font-size: 1.2rem; color: var(--ink); text-decoration: none;
 }
 
