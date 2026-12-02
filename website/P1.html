@@ -1,20 +1,27 @@
+<!--
+  P1.html, Google page (template)
+  copy this file for P2.html (TikTok) and P3.html (YouTube), then change:
+    - the <title> and the kicker text
+    - which menu link has aria-current="page"
+    - the text
+  all styling comes from style.css the guide at the top of that
+  file lists every class you are meant to use.
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Digital Age - an IT1 project about Google, TikTok and YouTube. Work in progress.">
-  <title>Digital Samtid · Home</title>
+  <meta name="description" content="Our Google project - work in progress.">
+  <title>Google · Digital Age</title>
   <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg">
   <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
-  <!-- Thin bar at the very top that fills up as you scroll -->
-  <div class="progress" aria-hidden="true"></div>
 
-  <!-- Header + footer get copied to every page, keep them identical -->
-  <header class="site-header" id="top">
+  <!-- same header as index.html, only aria-current moved -->
+  <header class="site-header">
     <div class="container nav-bar">
       <a class="brand" href="index.html">
         <img class="brand-logo" src="favicons/favicon.svg" alt="" width="34" height="34">
@@ -22,13 +29,79 @@
       </a>
       <nav aria-label="Main menu">
         <ul class="nav-links">
-          <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="P1.html">Google</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="P1.html" aria-current="page">Google</a></li>
           <li><a href="P2.html">TikTok</a></li>
           <li><a href="P3.html">YouTube</a></li>
         </ul>
       </nav>
     </div>
   </header>
+
+  <main id="main">
+
+    <!-- dark title band, use this on every project page -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Google</p>
+        <h1>Our Google question goes here</h1>
+        <p class="lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Short intro to the question.</p>
+      </div>
+    </section>
+
+    <!-- .prose keeps the text at a readable width -->
+    <section class="section">
+      <div class="container prose">
+        <h2>Background</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero.</p>
+
+        <h2>Discussion</h2>
+        <p>Lorem ipsum dolor sit amet. Arguments for and against go here, with sources linked in the text.</p>
+        <div class="info-box">
+          <p><strong>Fact goes here:</strong> lorem ipsum (link the source).</p>
+        </div>
+
+        <h2>Conclusion</h2>
+        <p>Lorem ipsum, answer</p>
+
+        <h2>Sources</h2>
+        <ol class="source-list">
+          <li>Add a source here — and link it in the text above too.</li>
+          <li>Author (year). <a href="https://www.example.com">Title of the source</a></li>
+        </ol>
+
+        <p class="note">This page is a template. Copy it for P2.html and P3.html, then change the title, the kicker, and which menu link has aria-current="page".</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- same footer as index.html -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="brand">
+          <img class="brand-logo" src="favicons/favicon.svg" alt="" width="34" height="34">
+          <span>Digital Age</span>
+        </p>
+        <p>An IT1 project about technology, individuals and society. Still under construction.</p>
+      </div>
+      <nav aria-label="Footer menu">
+        <h2 class="footer-h">Pages</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="P1.html">Google</a></li>
+          <li><a href="P2.html">TikTok</a></li>
+          <li><a href="P3.html">YouTube</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p class="palette" aria-label="Our colour palette">
+        <span class="dot dot-ink" title="#1C2321"></span>
+        <span class="dot dot-blue" title="#AFC1D6"></span>
+        <span class="dot dot-gray" title="#5E6572"></span>
+      </p>
+    </div>
+  </footer>
 </body>
 </html>
