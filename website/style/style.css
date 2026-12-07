@@ -7,7 +7,7 @@
       (P1.html = Google, P2.html = TikTok, P3.html = YouTube)
    2. copy the <header> and <footer> from index.html
    3. move aria-current="page" onto your own menu link
-   4. build your content inside <main id="main"> like this:
+   4. build your content inside <main id=""> like this:
 
       <section class="page-hero">
         <div class="container">
