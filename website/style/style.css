@@ -129,7 +129,7 @@ a { color: var(--link); }
       "turn one full round".
    Result: mouse over the site name -> the logo turns one round
    smoothly. Mouse away -> transform goes back to 0, and the same
-   transition makes it turn smoothly back. No javascript needed. */
+   transition makes it turn smoothly back. */
 .brand-logo {
   width: 34px; height: 34px;
   transition: transform .6s ease;
