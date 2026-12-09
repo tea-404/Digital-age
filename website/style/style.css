@@ -1,61 +1,14 @@
-/* ============================================================
-   style.css — shared styles for Digital Samtid
-   ------------------------------------------------------------
-   READ THIS BEFORE YOU BUILD YOUR PAGE (P1 / P2 / P3):
-
-   1. make your file next to index.html
-      (P1.html = Google, P2.html = TikTok, P3.html = YouTube)
-   2. copy the <header> and <footer> from index.html
-   3. move aria-current="page" onto your own menu link
-   4. build your content inside <main id=""> like this:
-
-      <section class="page-hero">
-        <div class="container">
-          <p class="kicker">Project 01 · Google</p>
-          <h1>Your question here</h1>
-          <p class="lead">short intro…</p>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container prose">
-          <h2>Background</h2>
-          <p>text… link your sources straight in the text</p>
-          <div class="info-box"><p>a fact worth highlighting</p></div>
-          <h2>Sources</h2>
-          <ol class="source-list">
-            <li><a href="https://…">Author (year) — title</a></li>
-          </ol>
-        </div>
-      </section>
-
-   P1.html is a working example copy it for P2/P3.
-   colours live in :root, change them once and everything updates.
-
-   fonts: headings use Times New Roman and body text uses Arial.
-   both are built into every computer, so we download nothing and
-   there are no links to outside urls anywhere in this file.
-   (the only url() is our own hero picture from the assets folder.)
-
-   animations: on purpose there are only two on the whole site,
-   both in the navbar, both one-liners:
-     - menu links get an underline on hover
-     - the logo (favicon.svg) turns one round on hover
-   the logo one is explained step by step further down.
-============================================================ */
-
-/* our three colours + a few lighter mixes of them */
 :root {
-  --ink: #1C2321;      /* required */
-  --blue: #AFC1D6;     /* required */
-  --gray: #5E6572;     /* required */
+  --ink: #1C2321;
+  --blue: #AFC1D6;
+  --gray: #5E6572;     
   --ink-2: #232B28;
   --paper: #F5F7FA;
   --paper-2: #EAEFF4;
   --blue-2: #C8D5E4;
   --blue-3: #E2E9F1;
   --border: #D2DBE5;
-  --link: #3E5A80;     /* darker blue so links are readable on light bg */
+  --link: #3E5A80;
 }
 
 /* ---- basics ---- */
@@ -68,7 +21,6 @@ body {
   line-height: 1.6;
 }
 
-/* Times New Roman for all headings and the site name */
 h1, h2, h3, .brand {
   font-family: "Times New Roman", Times, serif;
   font-weight: bold;
@@ -78,14 +30,11 @@ h1, h2, h3, .brand {
 img { display: block; max-width: 100%; }
 a { color: var(--link); }
 
-/* visible focus ring for keyboard users */
 :focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
 .hero :focus-visible, .page-hero :focus-visible, .site-footer :focus-visible { outline-color: var(--blue); }
 
-/* centred content box, used inside every section */
 .container { max-width: 1000px; margin: 0 auto; padding: 0 1.25rem; }
 
-/* hidden until it gets keyboard focus */
 .skip-link {
   position: absolute; top: -4rem; left: 1rem;
   background: var(--ink); color: #fff; padding: .6rem 1rem;
@@ -93,7 +42,6 @@ a { color: var(--link); }
 }
 .skip-link:focus { top: 0; }
 
-/* ---- header + nav (copy this markup to your page) ---- */
 .site-header {
   position: sticky; top: 0;
   background: var(--paper);
@@ -115,31 +63,12 @@ a { color: var(--link); }
   font-size: 1.2rem; color: var(--ink); text-decoration: none;
 }
 
-/* ---- The spinning logo (favicon.svg) ----
-   How this works, step by step:
-   1. The logo is a normal picture in the HTML:
-      <img class="brand-logo" src="favicon.svg">
-   2. "Transition: transform .6s ease" tells the browser:
-      if the transform on this picture ever changes, do not jump
-      straight to the new state, glide there over 0.6 seconds.
-   3. ".brand:hover .brand-logo" means: while the mouse is anywhere
-      on the .brand link (the logo AND the site name next to it),
-      use the rule inside the { } on the logo.
-   4. That rule is "transform: rotate(360deg)", which just means
-      "turn one full round".
-   Result: mouse over the site name -> the logo turns one round
-   smoothly. Mouse away -> transform goes back to 0, and the same
-   transition makes it turn smoothly back. */
 .brand-logo {
   width: 34px; height: 34px;
   transition: transform 0.6s ease;
 }
 .brand:hover .brand-logo { transform: rotate(360deg); }
 
-/* ---- menu links ----
-   Kept as simple as possible so everyone can explain it:
-   hovering a link gives it an underline and the link colour.
-   no pseudo-elements, no transforms, nothing clever. */
 .nav-links { 
   display: flex;
   flex-wrap: wrap; 
@@ -156,7 +85,6 @@ a { color: var(--link); }
   transition: transform 0.2s ease, color 0.2s ease; 
 }
 
-/* Update the hover state to move the text upwards */
 .nav-links a:hover { 
   color: var(--link); 
   text-decoration: underline; 
@@ -164,18 +92,12 @@ a { color: var(--link); }
   transform: translateY(-3px); 
 }
 
-/* The page you are on right now: bold + underline,
-   so you can see it without relying on colour alone */
 .nav-links a[aria-current="page"] {
   font-weight: bold; 
   text-decoration: underline; 
   text-underline-offset: 6px;
 }
 
-/* ---- Hero (home page only) ----
-   layer order: dark overlay first so text stays readable,
-   then our own photo from the assets folder (not a web url),
-   then a gradient that shows if the photo is missing */
 .hero {
   position: relative;
   padding: 4.5rem 0;
@@ -204,7 +126,6 @@ a { color: var(--link); }
 }
 .hero-link:hover { color: #fff; }
 
-/* small reminder while the photo is missing */
 .hero-note {
   position: absolute; bottom: .8rem; left: 1.25rem;
   font-size: .75rem; color: var(--gray);
@@ -212,7 +133,6 @@ a { color: var(--link); }
   padding: .2rem .6rem;
 }
 
-/* ---- Sections (use these on every page) ---- */
 .section { padding: 3.5rem 0; }
 .section h2 { 
   font-size: clamp(1.5rem, 3vw, 2rem);
@@ -221,13 +141,11 @@ a { color: var(--link); }
 .section-intro { color: var(--gray); max-width: 60ch; margin-bottom: 2rem; }
 .section-tint { background: var(--paper-2); border-top: 1px solid var(--border); }
 
-/* Readable text column for your discussion */
 .prose { max-width: 70ch; }
 .prose p + p { margin-top: 1rem; }
 .prose h2 { margin-top: 2rem; }
 .prose h2:first-child { margin-top: 0; }
 
-/* Highlighted fact box */
 .info-box {
   background: var(--blue-3);
   border-left: 5px solid var(--blue);
@@ -236,7 +154,6 @@ a { color: var(--link); }
   margin-top: 1.5rem;
 }
 
-/* numbered source list */
 .source-list { margin: 1rem 0 0 1.2rem; }
 .source-list li { margin-bottom: .5rem; }
 .source-list a { font-weight: bold; }
@@ -246,7 +163,6 @@ a { color: var(--link); }
   margin-top: 1.5rem;
 }
 
-/* ---- page-hero: dark title band for P1/P2/P3 ---- */
 .page-hero {
   background: linear-gradient(150deg, var(--ink), var(--ink-2));
   color: var(--blue-2);
@@ -260,8 +176,6 @@ a { color: var(--link); }
   max-width: 26ch;
 }
 
-/* ---- project cards ----
-   Auto-fit + minmax = the cards reflow on small screens by themselves */
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -275,8 +189,7 @@ a { color: var(--link); }
   padding: 1.5rem;
   transition: transform .25s ease, box-shadow .25s ease;
 }
-/* The only card effect: a small lift on hover.
-   Same idea as the logo: transition makes the change smooth */
+
 .card:hover {
   transform: translateY(-4px);
   box-shadow: 0 10px 24px rgba(28, 35, 33, .15);
@@ -302,7 +215,6 @@ a { color: var(--link); }
 
 .card .read:hover { text-decoration: underline; }
 
-/* ---- footer (copy this markup too) ---- */
 .site-footer { 
   background: var(--ink); color: var(--blue-2); 
   border-top: 4px solid var(--blue); 
@@ -345,7 +257,7 @@ a { color: var(--link); }
   font-size: .85rem; 
   color: var(--blue-2);
 }
-/* the three palette colours as dots */
+
 .palette { 
   display: flex; 
   gap: .4rem; 
@@ -364,16 +276,13 @@ a { color: var(--link); }
 .dot-blue { background: #AFC1D6; }
 .dot-gray { background: #5E6572; }
 
-/* ---- smaller screens ---- */
+
 @media (max-width: 700px) {
   .hero { padding: 3rem 0; }
   .section { padding: 2.5rem 0; }
   .footer-grid { flex-direction: column; gap: 1.5rem; }
 }
 
-/* Respect users who don't want motion.
-   This also switches off the logo spin and the card lift,
-   because it kills every transition on the page at once */
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
