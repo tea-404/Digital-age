@@ -3,13 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Google project">
-  <title>Google · Digital Age</title>
+  <meta name="description" content="Google and the Search Engine Manipulation Effect (SEME): can the ranking of search results change what users believe?">
+  <title>Google &amp; SEME - Digital Age</title>
   <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg">
   <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
-
   <header class="site-header">
     <div class="container nav-bar">
       <a class="brand" href="index.html">
@@ -29,35 +28,102 @@
 
   <main id="main">
 
-    <section class="page-hero">
+    <section class="page-hero page-hero-1">
       <div class="container">
         <p class="kicker">Google</p>
-        <h1>Our Google question goes here</h1>
-        <p class="lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Short intro to the question.</p>
+        <h1>Can search rankings change your mind?</h1>
+        <p class="lead">To what extent does Google's ranking of search results shape users' perception of information through the search engine manipulation effect (SEME)?</p>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section-tint" id="question">
       <div class="container prose">
-        <h2>Background</h2>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero.</p>
+        <h2>The question</h2>
+        <p lang="nb"><em>I hvilken grad påvirker Googles rangering av søkeresultater brukeres oppfatning av informasjon gjennom søkemotormanipulasjonseffekten (SEME)?</em></p>
+        <p>Why it matters: Google handles roughly <a href="https://gs.statcounter.com/search-engine-market-share">91% of worldwide search traffic (StatCounter, 2026)</a>, and eye-tracking studies show that users scan results from the top and trust higher-ranked links more, even when lower results are more relevant (<a href="https://www.pnas.org/doi/10.1073/pnas.1419828112">Epstein &amp; Robertson, 2015</a>). If the order of results changes what people believe, ranking becomes power over public opinion.</p>
+      </div>
+    </section>
 
-        <h2>Discussion</h2>
-        <p>Lorem ipsum dolor sit amet. Arguments for and against go here, with sources linked in the text.</p>
+    <section class="section" id="background">
+      <div class="container prose">
+        <h2>Background: what is SEME?</h2>
+        <p>The <strong>search engine manipulation effect (SEME)</strong> is a term coined by psychologist Robert Epstein and Ronald E. Robertson in their <a href="https://www.pnas.org/doi/10.1073/pnas.1419828112">2015 PNAS study</a>. It means a shift in opinions or voting preferences caused by a biased ordering of search results. SEME is about what the search company itself does, not about websites climbing the rankings (SEO), and not the same as a <em>filter bubble</em>, where personalisation narrows what you see.</p>
+        <p>Two key terms. <strong>Ranking bias</strong> means ordering the same results so one viewpoint sits on top. <strong>Undecided voters</strong> are the group SEME affects most: people without a firm opinion. The study measured the effect with <strong>Vote Manipulation Power (VMP)</strong>, the percentage increase in people saying they would vote for the favoured candidate - a calculation that is disputed, as I show below.</p>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="evidence">
+      <div class="container prose">
+        <h2>What the research shows</h2>
+        <p><a href="https://www.pnas.org/doi/10.1073/pnas.1419828112">Epstein and Robertson (2015)</a> ran five double-blind, randomised controlled experiments with <strong>4,556 undecided voters</strong> in the United States and India, one of them during India's 2014 Lok Sabha election. Participants stated their preference, researched the candidates in a simulated search engine where everyone saw the same 30 real results in a different order, then stated their preference again.</p>
         <div class="info-box">
-          <p><strong>Fact goes here:</strong> lorem ipsum (link the source).</p>
+          <p><strong>Key findings (<a href="https://www.pnas.org/doi/10.1073/pnas.1419828112">PNAS, 2015</a>):</strong> biased rankings shifted voting preferences by <strong>20% or more</strong>; the shift was much higher in some demographic groups; and the bias could be masked so participants showed <strong>no awareness</strong> of being manipulated.</p>
         </div>
+        <p>Because many elections are won by small margins, the authors argue a search company could in principle tip close elections. Note the limits: a short lab session, stated preferences rather than actual votes, and mostly undecided participants.</p>
+      </div>
+    </section>
 
+    <section class="section" id="criticism">
+      <div class="container prose">
+        <h2>How strong is the evidence?</h2>
+        <p>I rated each source by type before using it:</p>
+        <ul class="source-list">
+          <li><strong>Peer-reviewed research:</strong> the <a href="https://www.pnas.org/doi/10.1073/pnas.1419828112">PNAS article</a> has the strongest design - randomised, controlled, double-blind. The <a href="https://www.researchgate.net/publication/280911470_The_search_engine_manipulation_effect_SEME_and_its_possible_impact_on_the_outcomes_of_elections">ResearchGate copy</a> is the same study, so I count it once.</li>
+          <li><strong>Independent critique:</strong> computer scientist Katharina A. Zweig re-analysed the paper for <a href="https://algorithmwatch.org/en/watching-the-watchers-epstein-and-robertsons-search-engine-manipulation-effect/">AlgorithmWatch (2017)</a>. VMP sums the shifts for all candidates instead of averaging them. In the most realistic experiment (Indian voters who knew the candidates), the shift is about <strong>2-4% of all voters</strong>, not 20-80%. The 20% figure appears only after removing "underdog" voters, and 80% comes from testing many arbitrary subgroups, so it can appear by chance (<em>multiple testing</em>).</li>
+          <li><strong>Advocacy:</strong> <a href="https://mindmatters.ai/2025/05/how-google-can-control-and-manipulate-public-opinion/">Mind Matters (Dembski, 2025)</a> is part of the series "The evilization of Google", published by the Discovery Institute. It repeats Epstein's largest claims and campaigns against Google - an example of how SEME is amplified, not independent evidence.</li>
+          <li><strong>Encyclopedia:</strong> <a href="https://en.wikipedia.org/wiki/Search_engine_manipulation_effect">Wikipedia</a> is a useful map, but the article is flagged for notability and leans on Epstein's own essays, so I followed its references instead.</li>
+          <li><strong>The company:</strong> Google <a href="https://en.wikipedia.org/wiki/Search_engine_manipulation_effect">denies re-ranking results to manipulate sentiment</a> and describes its ranking as built for relevance (<a href="https://www.google.com/search/howsearchworks/">How Search works</a>).</li>
+        </ul>
+        <p>My assessment: an order effect exists and is well supported.</p>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="privacy">
+      <div class="container prose">
+        <h2>Privacy: the fuel for personalised ranking</h2>
+        <p>Rankings are not identical for everyone. Google personalises using personal data (<span lang="nb">personopplysninger</span>): search terms, location, device information and activity across its services, as its <a href="https://policies.google.com/privacy?hl=en">Privacy Policy</a> describes. Under GDPR (in Norway <span lang="nb">personopplysningsloven</span>), Google needs a legal basis (<span lang="nb">behandlingsgrunnlag</span>), such as consent (<span lang="nb">samtykke</span>) or legitimate interest (<span lang="nb">berettiget interesse</span>). Users have rights to access (<span lang="nb">innsyn</span>) and erasure (<span lang="nb">sletting</span>), and companies must practise data minimisation (<span lang="nb">dataminimering</span>): never collect more than needed (<a href="https://www.datatilsynet.no/rettigheter-og-plikter/virksomhetenes-plikter/om-behandlingsgrunnlag/innledning/">Datatilsynet</a>).</p>
+
+        <figure>
+          <img src="assets/images/google-privacy-policy.png"
+               alt="Screenshot of Google's Privacy Policy page, which lists the types of information Google collects, such as search terms, location and device information.">
+          <figcaption>Google's own Privacy Policy: long and detailed, most users never read it. Screenshot: my own, December 2026.</figcaption>
+        </figure>
+
+        <p>Is consent then really <em>informed</em>? The French regulator CNIL fined Google <strong>50 million euros in January 2019</strong> because information about ad personalisation was scattered across documents and consent was neither informed nor unambiguous (<a href="https://www.dataprotectionreport.com/2019/01/first-multi-million-euro-gdpr-fine-google-llc-fined-e50-million-under-gdpr-for-transparency-and-consent-infringements-in-relation-to-use-of-personal-data-for-personalised-ads-2/">Data Protection Report, 2019</a>). Rights exist on paper; usability decides whether they work in practice.</p>
+
+        <figure>
+          <img src="assets/images/google-tosdr.png"
+               alt="Screenshot of the ToS;DR page for Google, which summarises Google's terms in plain language and gives Google the privacy grade E.">
+          <figcaption>ToS;DR ("Terms of Service; Didn't Read") simplifies the policy and grades Google E - its worst class. Screenshot: my own, December 2026.</figcaption>
+        </figure>
+
+        <p><a href="https://tosdr.org/en/service/217">ToS;DR's summary</a> lists that you may be tracked on other websites, that your profile is combined across Google's products, and that tracking can continue after you opt out. This mass collection and commercialisation of personal data is what makes ranking power individual and invisible: two citizens can search the same words and get different worlds.</p>
+      </div>
+    </section>
+
+    <section class="section" id="conclusion">
+      <div class="container prose">
         <h2>Conclusion</h2>
-        <p>Lorem ipsum, answer</p>
+        <p><strong>To a large extent in the laboratory - to uncertain extent in real life.</strong> Controlled experiments show biased ranking shifts undecided users' preferences by 20% or more, often without their awareness. But the most realistic experiment suggests only 2-4% of all voters, the 80% figure comes from subgroup fishing, and Google denies deliberate manipulation.</p>
+        <p>The democratic concern is the combination: one dominant company, personal data that makes ranking different for each of us, and no visibility into why results are ordered as they are. That argues for transparency and oversight - and for user-side defences: awareness of ranking bias, checking several sources, and reading simplified summaries like ToS;DR before consenting.</p>
+      </div>
+    </section>
 
+    <section class="section" id="sources">
+      <div class="container prose">
         <h2>Sources</h2>
         <ol class="source-list">
-          <li>Add a source here and link it in the text above too.</li>
-          <li>Author (year). <a href="https://www.example.com">Title of the source</a></li>
+          <li>Epstein, R. &amp; Robertson, R. E. (2015). <a href="https://www.pnas.org/doi/10.1073/pnas.1419828112">The search engine manipulation effect (SEME) and its possible impact on the outcomes of elections</a>. PNAS, 112(33), E4512-E4521.</li>
+          <li>Zweig, K. A. (2017). <a href="https://algorithmwatch.org/en/watching-the-watchers-epstein-and-robertsons-search-engine-manipulation-effect/">Watching the watchers: Epstein and Robertson's "Search Engine Manipulation Effect"</a>. AlgorithmWatch.</li>
+          <li>Dembski, W. (2025). <a href="https://mindmatters.ai/2025/05/how-google-can-control-and-manipulate-public-opinion/">How Google Can Control and Manipulate Public Opinion</a>. Mind Matters (Discovery Institute).</li>
+          <li><a href="https://en.wikipedia.org/wiki/Search_engine_manipulation_effect">Search engine manipulation effect</a>. Wikipedia.</li>
+          <li><a href="https://www.researchgate.net/publication/280911470_The_search_engine_manipulation_effect_SEME_and_its_possible_impact_on_the_outcomes_of_elections">ResearchGate copy of Epstein &amp; Robertson (2015)</a> - same study as no. 1.</li>
+          <li><a href="https://gs.statcounter.com/search-engine-market-share">Search Engine Market Share Worldwide</a>. StatCounter (2026).</li>
+          <li>Google (n.d.). <a href="https://policies.google.com/privacy?hl=en">Privacy Policy</a> and <a href="https://www.google.com/search/howsearchworks/">How Search works</a>.</li>
+          <li><a href="https://tosdr.org/en/service/217">Google - grade E</a>. ToS;DR (Terms of Service; Didn't Read).</li>
+          <li>Data Protection Report (2019). <a href="https://www.dataprotectionreport.com/2019/01/first-multi-million-euro-gdpr-fine-google-llc-fined-e50-million-under-gdpr-for-transparency-and-consent-infringements-in-relation-to-use-of-personal-data-for-personalised-ads-2/">Google LLC fined 50 million euros under GDPR</a>. Norton Rose Fulbright.</li>
+          <li>Datatilsynet (n.d.). <a href="https://www.datatilsynet.no/rettigheter-og-plikter/virksomhetenes-plikter/om-behandlingsgrunnlag/innledning/" lang="nb">Behandlingsgrunnlag</a> and <a href="https://www.datatilsynet.no/rettigheter-og-plikter/personvernprinsippene/" lang="nb">Personvernprinsippene</a>.</li>
         </ol>
-
-        <p class="note">This page is a template. Copy it for P2.html and P3.html, then change the title, the kicker, and which menu link has aria-current="page".</p>
       </div>
     </section>
   </main>
@@ -69,7 +135,7 @@
           <img class="brand-logo" src="favicons/favicon.svg" alt="" width="34" height="34">
           <span>Digital Age</span>
         </p>
-        <p>An IT1 project about technology, individuals and society. Still under construction.</p>
+        <p>An IT1 project about technology, individuals and society. Built with HTML and CSS, and tested for universal design.</p>
       </div>
       <nav aria-label="Footer menu">
         <h2 class="footer-h">Pages</h2>
@@ -82,7 +148,7 @@
       </nav>
     </div>
     <div class="container footer-bottom">
-      <p class="palette" aria-label="Our colour palette">
+      <p class="palette" aria-label="Our colour palette: ink #1C2321, blue #AFC1D6, gray #5E6572">
         <span class="dot dot-ink" title="#1C2321"></span>
         <span class="dot dot-blue" title="#AFC1D6"></span>
         <span class="dot dot-gray" title="#5E6572"></span>

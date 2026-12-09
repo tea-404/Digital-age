@@ -1,21 +1,29 @@
+/* CSS variables, used as var(--name) throughout this file:
+   https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties */
 :root {
   --ink: #1C2321;
   --blue: #AFC1D6;
-  --gray: #5E6572;     
+  --gray: #5E6572;
   --ink-2: #232B28;
   --paper: #F5F7FA;
   --paper-2: #EAEFF4;
   --blue-2: #C8D5E4;
   --blue-3: #E2E9F1;
   --border: #D2DBE5;
-  --link: #3E5A80;
+  --link: #2F4A6E;
 }
 
+/* box-sizing: https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing */
 * { box-sizing: border-box; margin: 0; }
+
+/* scroll-behavior: https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-behavior */
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background: var(--paper);
+  background: var(--blue);
   color: var(--ink);
   line-height: 1.6;
 }
@@ -29,11 +37,14 @@ h1, h2, h3, .brand {
 img { display: block; max-width: 100%; }
 a { color: var(--link); }
 
+/* :focus-visible: https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible
+   outline: https://developer.mozilla.org/en-US/docs/Web/CSS/outline */
 :focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
 .hero :focus-visible, .page-hero :focus-visible, .site-footer :focus-visible { outline-color: var(--blue); }
 
 .container { max-width: 1000px; margin: 0 auto; padding: 0 1.25rem; }
 
+/* position absolute: https://developer.mozilla.org/en-US/docs/Web/CSS/position */
 .skip-link {
   position: absolute; top: -4rem; left: 1rem;
   background: var(--ink); color: #fff; padding: .6rem 1rem;
@@ -41,9 +52,11 @@ a { color: var(--link); }
 }
 .skip-link:focus { top: 0; }
 
+/* position sticky: https://developer.mozilla.org/en-US/docs/Web/CSS/position
+   z-index: https://developer.mozilla.org/en-US/docs/Web/CSS/z-index */
 .site-header {
   position: sticky; top: 0;
-  background: var(--paper);
+  background: var(--blue);
   border-bottom: 1px solid var(--border);
   z-index: 1000;
 }
@@ -56,94 +69,158 @@ a { color: var(--link); }
 }
 
 .brand {
-  display: flex; 
-  align-items: center; 
+  display: flex;
+  align-items: center;
   gap: .6rem;
   font-size: 1.2rem; color: var(--ink); text-decoration: none;
 }
 
+/* transition: https://developer.mozilla.org/en-US/docs/Web/CSS/transition
+   transform: https://developer.mozilla.org/en-US/docs/Web/CSS/transform
+   (same technique on .nav-links a and .card below) */
 .brand-logo {
   width: 34px; height: 34px;
   transition: transform 0.6s ease;
 }
 .brand:hover .brand-logo { transform: rotate(360deg); }
 
-.nav-links { 
+.nav-links {
   display: flex;
-  flex-wrap: wrap; 
+  flex-wrap: wrap;
   gap: .25rem 1.4rem;
   list-style: none;
-  padding: 0; 
+  padding: 0;
 }
 
-.nav-links a { 
-  display: inline-block; 
-  padding: .3rem 0; 
-  color: var(--ink); 
-  text-decoration: none; 
-  transition: transform 0.2s ease, color 0.2s ease; 
+.nav-links a {
+  display: inline-block;
+  padding: .3rem 0;
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 0.2s ease;
 }
 
-.nav-links a:hover { 
-  color: var(--link); 
-  text-decoration: underline; 
-  text-underline-offset: 6px; 
-  transform: translateY(-3px); 
-}
-
-.nav-links a[aria-current="page"] {
-  font-weight: bold; 
-  text-decoration: underline; 
+/* text-underline-offset: https://developer.mozilla.org/en-US/docs/Web/CSS/text-underline-offset */
+.nav-links a:hover {
+  text-decoration: underline;
   text-underline-offset: 6px;
+  transform: translateY(-3px);
 }
 
-.hero {
-  position: relative;
-  padding: 4.5rem 0;
-  color: var(--blue-2);
-  background-color: var(--ink);
-  background-image:
-    linear-gradient(rgba(28, 35, 33, .8), rgba(28, 35, 33, .9)),
-    url("../assets/hero.jpg"),
-    linear-gradient(150deg, var(--ink) 0%, var(--ink-2) 100%);
-  background-size: auto, cover, auto;
-  background-position: center;
-  background-repeat: no-repeat;
+/* attribute selector: https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors */
+.nav-links a[aria-current="page"] {
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 6px;
 }
 
 .kicker {
   text-transform: uppercase; letter-spacing: .12em;
-  font-size: .78rem; font-weight: bold; color: var(--blue);
+  font-size: .78rem; font-weight: bold; color: var(--ink);
 }
+.page-hero .kicker { color: var(--blue); }
+
+/* linear-gradient: https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/linear-gradient
+   multiple backgrounds: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_backgrounds_and_borders/Using_multiple_backgrounds
+   rgba colors: https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/rgba */
+.hero {
+  --hero-image: url("../assets/hero.jpg");
+  --hero-size: cover;
+  position: relative;
+  width: 100%;
+  min-height: max(340px, 80vh);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3rem 0 4rem;
+  color: var(--blue-2);
+  background-color: var(--ink);
+  background-image:
+    linear-gradient(rgba(28, 35, 33, .8), rgba(28, 35, 33, .9)),
+    var(--hero-image),
+    linear-gradient(150deg, var(--ink) 0%, var(--ink-2) 100%);
+  background-size: 100% 100%, var(--hero-size), 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.page-hero {
+  --hero-image: url("../assets/hero.jpg");
+  --hero-size: cover;
+  position: relative;
+  width: 100%;
+  min-height: max(340px, 80vh); /* max(): https://developer.mozilla.org/en-US/docs/Web/CSS/max */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3rem 0 4rem;
+  color: var(--blue-2);
+  background-color: var(--ink);
+  background-image:
+    linear-gradient(rgba(28, 35, 33, .8), rgba(28, 35, 33, .9)),
+    var(--hero-image),
+    linear-gradient(150deg, var(--ink) 0%, var(--ink-2) 100%);
+  background-size: 100% 100%, var(--hero-size), 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-bottom: 4px solid var(--blue);
+}
+
+.page-hero-1 { --hero-image: url("../assets/images/p1-hero.jpg"); }
+.page-hero-2 { --hero-image: url("../assets/images/p2-hero.jpg"); }
+.page-hero-3 { --hero-image: url("../assets/images/p3-hero.jpg"); }
+
+.page-hero .container { width: 100%; }
+
+/* clamp(): https://developer.mozilla.org/en-US/docs/Web/CSS/clamp
+   vw and ch units (ch also used below): https://developer.mozilla.org/en-US/docs/Web/CSS/length */
 .hero h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); color: #fff; margin: .5rem 0 1rem; }
+
+.page-hero h1 {
+  color: #fff;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin: .4rem 0 .8rem;
+  max-width: 26ch;
+}
+
 .lead { font-size: 1.1rem; max-width: 52ch; }
 
 .hero-link {
   display: inline-block; margin-top: 1.5rem;
   color: var(--blue-2); font-weight: bold; text-decoration: none;
-  border-bottom: 2px solid var(--link); padding-bottom: .15rem;
+  border-bottom: 2px solid var(--blue); padding-bottom: .15rem;
 }
 .hero-link:hover { color: #fff; }
 
 .hero-note {
   position: absolute; bottom: .8rem; left: 1.25rem;
-  font-size: .75rem; color: var(--gray);
+  font-size: .75rem; color: var(--blue-3);
+  background: rgba(28, 35, 33, .85);
   border: 1px dashed var(--gray); border-radius: 6px;
   padding: .2rem .6rem;
 }
 
 .section { padding: 3.5rem 0; }
-.section h2 { 
+.section h2 {
   font-size: clamp(1.5rem, 3vw, 2rem);
   margin-bottom: .8rem;
 }
-.section-intro { color: var(--gray); max-width: 60ch; margin-bottom: 2rem; }
-.section-tint { background: var(--paper-2); border-top: 1px solid var(--border); }
+.section-intro { color: var(--ink); max-width: 60ch; margin-bottom: 2rem; }
+.section-tint { background: var(--paper); border-top: 1px solid var(--border); }
+
+/* attribute selector [id]: https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors
+   scroll-margin-top: https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-margin-top */
+[id] {
+  scroll-margin-top: 5.5rem;
+}
 
 .prose { max-width: 70ch; }
+/* adjacent sibling selector (+): https://developer.mozilla.org/en-US/docs/Web/CSS/Adjacent_sibling_combinator */
 .prose p + p { margin-top: 1rem; }
 .prose h2 { margin-top: 2rem; }
 .prose h2:first-child { margin-top: 0; }
+.prose figure { margin: 1.5rem 0; }
+.prose figcaption { font-size: .9rem; margin-top: .5rem; }
 
 .info-box {
   background: var(--blue-3);
@@ -157,24 +234,7 @@ a { color: var(--link); }
 .source-list li { margin-bottom: .5rem; }
 .source-list a { font-weight: bold; }
 
-.note { 
-  font-size: .9rem; color: var(--gray);
-  margin-top: 1.5rem;
-}
-
-.page-hero {
-  background: linear-gradient(150deg, var(--ink), var(--ink-2));
-  color: var(--blue-2);
-  padding: 3rem 0;
-  border-bottom: 4px solid var(--blue);
-}
-
-.page-hero h1 { 
-  color: #fff; font-size: clamp(1.8rem, 4vw, 2.6rem);
-  margin: .4rem 0 .8rem;
-  max-width: 26ch;
-}
-
+/* auto-fit and minmax in grid: https://css-tricks.com/auto-sizing-columns-css-grid-auto-fill-vs-auto-fit/ */
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -191,51 +251,52 @@ a { color: var(--link); }
 
 .card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 10px 24px rgba(28, 35, 33, .15);
+  box-shadow: 0 10px 24px rgba(28, 35, 33, .35);
 }
 
-.card-logo { 
-  width: 64px; 
-  height: 64px; 
-  object-fit: contain; 
+/* object-fit: https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit */
+.card-logo {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
 }
 
 .card h3 { font-size: 1.4rem; }
-.card-text { 
+.card-text {
   color: var(--gray);
-  font-size: .95rem; 
+  font-size: .95rem;
 }
 
-.card .read { 
-  margin-top: auto; 
-  font-weight: bold; 
-  text-decoration: none; 
+.card .read {
+  margin-top: auto;
+  font-weight: bold;
+  text-decoration: none;
 }
 
 .card .read:hover { text-decoration: underline; }
 
-.site-footer { 
-  background: var(--ink); color: var(--blue-2); 
-  border-top: 4px solid var(--blue); 
+.site-footer {
+  background: var(--ink); color: var(--blue-2);
+  border-top: 4px solid var(--blue);
 }
 
 .footer-grid {
-  display: flex; 
-  flex-wrap: wrap; 
+  display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
-  gap: 2rem; 
+  gap: 2rem;
   padding: 2.5rem 0 1.5rem;
 }
 
 .footer-brand { max-width: 34ch; }
-.site-footer .brand { 
+.site-footer .brand {
   color: #fff;
   margin-bottom: .6rem;
 }
 
-.footer-brand p { 
+.footer-brand p {
   font-size: .93rem;
-  color: var(--blue-2); 
+  color: var(--blue-2);
 }
 
 .footer-h {
@@ -246,42 +307,49 @@ a { color: var(--link); }
 .footer-links { list-style: none; padding: 0; display: grid; gap: .4rem; }
 .footer-links a { color: var(--blue-2); }
 .footer-links a:hover { color: #fff; }
+
 .footer-bottom {
   display: flex;
-  flex-wrap: wrap; 
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: .6rem 1.5rem;
   border-top: 1px solid var(--gray);
-  padding: 1rem 0; 
-  font-size: .85rem; 
+  padding: 1rem 0;
+  font-size: .85rem;
   color: var(--blue-2);
 }
 
-.palette { 
-  display: flex; 
-  gap: .4rem; 
+.palette {
+  display: flex;
+  gap: .4rem;
 }
 
-.dot { width: 14px;
-  height: 14px; 
-  border-radius: 50%; 
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
 }
 
-.dot-ink { 
-  background: #1C2321; 
-  border: 1px solid var(--gray); 
+.dot-ink {
+  background: #1C2321;
+  border: 1px solid var(--gray);
 }
 
 .dot-blue { background: #AFC1D6; }
 .dot-gray { background: #5E6572; }
 
-
+/* media queries: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries */
 @media (max-width: 700px) {
-  .hero { padding: 3rem 0; }
+  .hero,
+  .page-hero { min-height: 260px; }
   .section { padding: 2.5rem 0; }
   .footer-grid { flex-direction: column; gap: 1.5rem; }
+  [id] { scroll-margin-top: 8rem; }
 }
 
+/* prefers-reduced-motion: https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+   !important: https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity */
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
+  html { scroll-behavior: auto; }
 }

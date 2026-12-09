@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Digital Age - an IT1 project about Google, TikTok and YouTube.">
-  <title>Digital Age · Home</title>
-  <link rel="icon" type="image/svg" href="favicon.svg">
+  <meta name="description" content="Digital Age - an IT1 project about how Google, TikTok and YouTube shape what we see and believe.">
+  <title>Digital Age - Home</title>
+  <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg">
   <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
+  <a class="skip-link" href="index.html#main">Skip to main content</a>
 
   <header class="site-header">
     <div class="container nav-bar">
@@ -33,35 +33,39 @@
     <section class="hero">
       <div class="container">
         <h1>Digital Age</h1>
-        <p class="lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-        <a class="hero-link" href="#projects">See the projects ↓</a>
+        <p class="lead">Three platforms, three algorithms, three questions. How do Google, TikTok and YouTube decide what billions of people see - and what does that do to our opinions, our privacy and our democracy?</p>
+        <a class="hero-link" href="index.html#projects">See the projects below</a>
       </div>
-      <p class="hero-note">Image about an algorithm from MIT.</p>
+      <p class="hero-note">An Image visualizing an algorithm by MIT</p>
     </section>
+
     <section class="section" id="projects">
       <div class="container">
         <h2>Our projects</h2>
-        <p class="section-intro">One platform each, one question each. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p class="section-intro">One platform each, one research question each. Every page presents the question, discusses it with linked sources, and ends with a conclusion.</p>
 
         <div class="card-grid">
           <article class="card">
             <img class="card-logo" src="assets/google.svg" alt="Google logo">
             <h3>Google</h3>
-            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+            <p>To what extent does Google's ranking of search results shape users' perception of information through the search engine manipulation effect (SEME)?</p>
+            <p class="card-text">Experiments, criticism and the privacy behind personalised ranking.</p>
             <a class="read" href="P1.html">Read the project</a>
           </article>
 
           <article class="card">
             <img class="card-logo" src="assets/tiktok.svg" alt="TikTok logo">
             <h3>TikTok</h3>
-            <p class="card-text">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>
+            <p>To what extent do TikTok's algorithms shape our opinions and attitudes through personalised content?</p>
+            <p class="card-text">The "For You" feed, echo chambers and GDPR.</p>
             <a class="read" href="P2.html">Read the project</a>
           </article>
 
           <article class="card">
             <img class="card-logo" src="assets/youtube.svg" alt="YouTube logo">
             <h3>YouTube</h3>
-            <p class="card-text">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p>
+            <p>How do YouTube's algorithms let misinformation thrive, and to what extent does that spread more misinformation?</p>
+            <p class="card-text">Recommendations, filter bubbles and source criticism.</p>
             <a class="read" href="P3.html">Read the project</a>
           </article>
         </div>
@@ -71,11 +75,27 @@
     <section class="section section-tint" id="about">
       <div class="container prose">
         <h2>What this project is about</h2>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet.</p>
-        <p>Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.</p>
+        <p>This is our IT1 project about technology, individuals and society. We investigate how algorithmic ranking and recommendation systems influence what people believe, and how the personal data behind those systems is collected and protected under GDPR.</p>
+        <p>We use sources of different types - peer-reviewed research, journalism, encyclopedias and company documents - and we assess their quality openly on each page. The site is built with our own HTML and CSS and tested against the WCAG criteria for universal design; the <a href="index.html#accessibility">accessibility list below</a> shows what we tested and measured.</p>
         <div class="info-box">
-          <p><strong>Fact goes here:</strong> lorem ipsum dolor sit amet, consectetur adipiscing elit. (source link goes here too)</p>
+          <p><strong>Why ranking matters:</strong> Google handles roughly 91% of all search-engine traffic worldwide (<a href="https://gs.statcounter.com/search-engine-market-share">StatCounter, 2026</a>). When one company orders the world's information, the order itself becomes power.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="accessibility">
+      <div class="container prose">
+        <h2>Universal design</h2>
+        <p>The assignment requires at least four WCAG criteria. We implemented and tested:</p>
+        <ul class="source-list">
+          <li><strong>1.1.1</strong> - descriptive alt text on informative images; decorative logos use alt="".</li>
+          <li><strong>1.4.1</strong> - the active page is marked with bold and underline, not colour alone.</li>
+          <li><strong>1.4.3</strong> - contrast measured from the hex values: body text 8.7:1, links 4.9:1 (minimum 4.5:1).</li>
+          <li><strong>1.4.4</strong> - heroes use min-height, so 200% zoom never clips text.</li>
+          <li><strong>1.4.10</strong> - tested at 320 pixels wide (400% zoom): no horizontal scrolling.</li>
+          <li><strong>3.1.1 / 3.1.2</strong> - lang="en" on the English pages, lang="nb" on Norwegian content.</li>
+          <li><strong>2.4.1</strong> - "Skip to main content" is the first Tab stop.</li>
+        </ul>
       </div>
     </section>
   </main>
@@ -87,7 +107,7 @@
           <img class="brand-logo" src="favicons/favicon.svg" alt="" width="34" height="34">
           <span>Digital Age</span>
         </p>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, laboriosam. Illum vero quia, ipsum iure fuga mollitia modi molestiae laboriosam odit possimus exercitationem, sapiente a harum praesentium aperiam maiores est!</p>
+        <p>An IT1 project about technology, individuals and society. Built with our own HTML and CSS, and tested for universal design.</p>
       </div>
       <nav aria-label="Footer menu">
         <h2 class="footer-h">Pages</h2>
@@ -100,7 +120,7 @@
       </nav>
     </div>
     <div class="container footer-bottom">
-      <p class="palette" aria-label="Our colour palette">
+      <p class="palette" aria-label="Our colour palette: ink #1C2321, blue #AFC1D6, gray #5E6572">
         <span class="dot dot-ink" title="#1C2321"></span>
         <span class="dot dot-blue" title="#AFC1D6"></span>
         <span class="dot dot-gray" title="#5E6572"></span>
